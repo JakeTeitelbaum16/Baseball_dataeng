@@ -1,0 +1,12 @@
+name: baseball
+version: "1.0.0"
+profile: baseball
+
+model-paths: ["models"]
+
+models:
+  baseball:
+    silver:
+      +schema: silver
+    gold:
+      +schema: gold
