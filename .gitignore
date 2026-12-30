@@ -3,6 +3,11 @@
 Raw_Data/
 .baseball_venv/
 
+target/
+dbt_packages/
+logs/
+.env
+
 
 
 # Byte-compiled / optimized / DLL files
@@ -228,3 +233,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+dbt_internal_packages/
+
+.DS_Store
